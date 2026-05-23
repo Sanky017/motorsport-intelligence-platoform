@@ -1,0 +1,23 @@
+# FastF1 Cache directory
+**/cache/
+
+# Python bytecode & caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE configuration files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
